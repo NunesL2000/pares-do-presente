@@ -1,0 +1,10 @@
+{
+  "nome": "Pares do Presente",
+  "linguagem": "Python",
+  "descricao": "Sorteio com restrições",
+  "execucao": "python app.py '{\"nomes\":[\"Ana\",\"Bia\",\"Caio\"],\"proibidos\":[[\"Ana\",\"Bia\"]],\"semente\":1}'",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
